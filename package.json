@@ -16,10 +16,11 @@
   },
   "devDependencies": {
     "@cap-js/sqlite": "^1",
-    "@sap/cds-dk": "^7"
+    "@sap/cds-dk": "^8.9.19"
   },
   "overrides": {
-    "tar": "^8.0.2"
+    "tar": "^8.0.2",
+    "xml2js": "^0.6.2"
   },
   "scripts": {
     "start": "cds-serve"
